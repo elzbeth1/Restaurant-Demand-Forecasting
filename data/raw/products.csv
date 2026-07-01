@@ -1,0 +1,21 @@
+product_id,product_name,category,meal_period,selling_price,cost_price,recipe_id,popularity_score,active_flag
+P001,Full English Breakfast,Breakfast,Breakfast,9.99,3.8,R001,18,True
+P002,Large Breakfast,Breakfast,Breakfast,11.99,4.6,R002,14,True
+P003,Eggs Benedict,Breakfast,Breakfast,8.99,3.2,R003,12,True
+P004,Toast & Butter,Breakfast,Breakfast,3.99,1.0,R004,8,True
+P005,Coffee,Beverage,Breakfast,2.99,0.4,R005,20,True
+P006,Tea,Beverage,Breakfast,2.49,0.3,R006,15,True
+P007,Latte,Beverage,Breakfast,3.49,0.6,R007,18,True
+P008,Chicken Burger,Main,Main,10.99,4.5,R008,20,True
+P009,Beef Burger,Main,Main,11.99,5.1,R009,16,True
+P010,Fish & Chips,Main,Main,12.99,5.8,R010,18,True
+P011,Margherita Pizza,Main,Main,11.49,4.8,R011,15,True
+P012,Pepperoni Pizza,Main,Main,12.49,5.2,R012,13,True
+P013,Chicken Tikka Masala,Main,Main,13.99,6.2,R013,10,True
+P014,Steak,Main,Main,16.99,8.5,R014,8,True
+P015,Chicken Caesar Salad,Main,Main,9.99,3.9,R015,7,True
+P016,Fries,Side,Main,3.99,0.9,R016,18,True
+P017,Garlic Bread,Side,Main,4.49,1.1,R017,10,True
+P018,Brownie,Dessert,Main,4.99,1.3,R018,10,True
+P019,Brownie with Ice Cream,Dessert,Main,5.99,1.8,R019,8,True
+P020,Fruit Salad,Dessert,Main,4.49,1.4,R020,5,True

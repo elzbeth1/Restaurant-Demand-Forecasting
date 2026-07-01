@@ -1,0 +1,451 @@
+sales_date,store_id,city,expected_customers,weather_condition,max_temperature,rainfall_mm,weekend_flag,bank_holiday,promotion_active
+2023-01-01,S001,Newcastle,246,Light Rain,1.8,1.4,True,False,True
+2023-01-01,S002,Gateshead,211,Light Rain,2.3,1.6,True,False,True
+2023-01-01,S003,Durham,167,Light Rain,1.7,1.1,True,False,True
+2023-01-01,S004,Sunderland,198,Light Rain,1.7,0.9,True,False,True
+2023-01-01,S005,Middlesbrough,182,Light Rain,2.1,0.7,True,False,True
+2023-01-02,S001,Newcastle,201,Cloudy,5.0,0.4,False,True,True
+2023-01-02,S002,Gateshead,168,Cloudy,5.6,0.0,False,True,True
+2023-01-02,S003,Durham,145,Cloudy,5.6,0.5,False,True,True
+2023-01-02,S004,Sunderland,155,Cloudy,5.1,0.0,False,True,True
+2023-01-02,S005,Middlesbrough,150,Cloudy,5.7,0.1,False,True,True
+2023-01-03,S001,Newcastle,190,Cloudy,2.6,0.7,False,False,True
+2023-01-03,S002,Gateshead,168,Cloudy,2.7,0.4,False,False,True
+2023-01-03,S003,Durham,136,Cloudy,3.0,0.3,False,False,True
+2023-01-03,S004,Sunderland,158,Cloudy,2.5,0.7,False,False,True
+2023-01-03,S005,Middlesbrough,139,Cloudy,2.6,0.8,False,False,True
+2023-01-04,S001,Newcastle,209,Light Rain,5.3,0.4,False,False,True
+2023-01-04,S002,Gateshead,182,Light Rain,5.1,0.3,False,False,True
+2023-01-04,S003,Durham,141,Light Rain,5.1,0.4,False,False,True
+2023-01-04,S004,Sunderland,166,Light Rain,5.7,0.5,False,False,True
+2023-01-04,S005,Middlesbrough,154,Light Rain,5.4,0.3,False,False,True
+2023-01-05,S001,Newcastle,229,Cloudy,6.8,0.0,False,False,True
+2023-01-05,S002,Gateshead,197,Cloudy,6.9,0.0,False,False,True
+2023-01-05,S003,Durham,163,Cloudy,6.6,0.8,False,False,True
+2023-01-05,S004,Sunderland,181,Cloudy,6.8,0.4,False,False,True
+2023-01-05,S005,Middlesbrough,183,Cloudy,6.9,0.6,False,False,True
+2023-01-06,S001,Newcastle,248,Heavy Rain,3.0,3.0,False,False,True
+2023-01-06,S002,Gateshead,215,Heavy Rain,2.9,3.6,False,False,True
+2023-01-06,S003,Durham,183,Heavy Rain,3.5,3.0,False,False,True
+2023-01-06,S004,Sunderland,205,Heavy Rain,3.3,3.1,False,False,True
+2023-01-06,S005,Middlesbrough,199,Heavy Rain,3.6,3.2,False,False,True
+2023-01-07,S001,Newcastle,312,Cloudy,3.0,0.4,True,False,True
+2023-01-07,S002,Gateshead,246,Cloudy,3.6,0.2,True,False,True
+2023-01-07,S003,Durham,219,Cloudy,3.0,0.8,True,False,True
+2023-01-07,S004,Sunderland,231,Cloudy,3.2,0.0,True,False,True
+2023-01-07,S005,Middlesbrough,216,Cloudy,2.8,0.0,True,False,True
+2023-01-08,S001,Newcastle,254,Light Rain,5.5,1.5,True,False,True
+2023-01-08,S002,Gateshead,214,Light Rain,6.5,1.6,True,False,True
+2023-01-08,S003,Durham,172,Light Rain,6.4,2.0,True,False,True
+2023-01-08,S004,Sunderland,196,Light Rain,5.5,1.8,True,False,True
+2023-01-08,S005,Middlesbrough,186,Light Rain,6.1,1.6,True,False,True
+2023-01-09,S001,Newcastle,182,Cloudy,5.1,0.1,False,False,True
+2023-01-09,S002,Gateshead,150,Cloudy,5.7,0.5,False,False,True
+2023-01-09,S003,Durham,122,Cloudy,5.0,0.1,False,False,True
+2023-01-09,S004,Sunderland,144,Cloudy,4.9,0.5,False,False,True
+2023-01-09,S005,Middlesbrough,142,Cloudy,5.6,0.0,False,False,True
+2023-01-10,S001,Newcastle,193,Light Rain,5.3,0.9,False,False,True
+2023-01-10,S002,Gateshead,167,Light Rain,5.3,0.9,False,False,True
+2023-01-10,S003,Durham,139,Light Rain,4.5,0.7,False,False,True
+2023-01-10,S004,Sunderland,146,Light Rain,4.6,1.3,False,False,True
+2023-01-10,S005,Middlesbrough,148,Light Rain,5.4,1.2,False,False,True
+2023-01-11,S001,Newcastle,210,Cloudy,2.7,0.0,False,False,True
+2023-01-11,S002,Gateshead,185,Cloudy,2.3,0.0,False,False,True
+2023-01-11,S003,Durham,152,Cloudy,2.6,0.7,False,False,True
+2023-01-11,S004,Sunderland,171,Cloudy,1.9,0.4,False,False,True
+2023-01-11,S005,Middlesbrough,159,Cloudy,2.3,0.2,False,False,True
+2023-01-12,S001,Newcastle,222,Heavy Rain,4.2,4.7,False,False,True
+2023-01-12,S002,Gateshead,189,Heavy Rain,3.8,4.3,False,False,True
+2023-01-12,S003,Durham,153,Heavy Rain,4.6,4.6,False,False,True
+2023-01-12,S004,Sunderland,181,Heavy Rain,4.1,4.5,False,False,True
+2023-01-12,S005,Middlesbrough,163,Heavy Rain,3.7,4.2,False,False,True
+2023-01-13,S001,Newcastle,270,Cloudy,4.7,0.0,False,False,True
+2023-01-13,S002,Gateshead,239,Cloudy,5.1,0.0,False,False,True
+2023-01-13,S003,Durham,186,Cloudy,5.3,0.5,False,False,True
+2023-01-13,S004,Sunderland,221,Cloudy,4.5,0.0,False,False,True
+2023-01-13,S005,Middlesbrough,209,Cloudy,5.1,0.0,False,False,True
+2023-01-14,S001,Newcastle,312,Cloudy,6.7,0.6,True,False,True
+2023-01-14,S002,Gateshead,250,Cloudy,7.0,0.0,True,False,True
+2023-01-14,S003,Durham,204,Cloudy,6.3,0.2,True,False,True
+2023-01-14,S004,Sunderland,235,Cloudy,6.6,0.3,True,False,True
+2023-01-14,S005,Middlesbrough,229,Cloudy,6.9,0.5,True,False,True
+2023-01-15,S001,Newcastle,263,Sunny,2.4,0.0,True,False,True
+2023-01-15,S002,Gateshead,221,Sunny,2.9,0.0,True,False,True
+2023-01-15,S003,Durham,173,Sunny,2.2,0.0,True,False,True
+2023-01-15,S004,Sunderland,210,Sunny,2.4,0.0,True,False,True
+2023-01-15,S005,Middlesbrough,192,Sunny,2.2,0.4,True,False,True
+2023-01-16,S001,Newcastle,188,Cloudy,5.9,0.8,False,False,True
+2023-01-16,S002,Gateshead,160,Cloudy,6.6,0.8,False,False,True
+2023-01-16,S003,Durham,128,Cloudy,6.7,0.6,False,False,True
+2023-01-16,S004,Sunderland,153,Cloudy,6.0,0.3,False,False,True
+2023-01-16,S005,Middlesbrough,139,Cloudy,6.0,0.2,False,False,True
+2023-01-17,S001,Newcastle,197,Cloudy,3.7,0.8,False,False,True
+2023-01-17,S002,Gateshead,167,Cloudy,3.8,0.4,False,False,True
+2023-01-17,S003,Durham,141,Cloudy,4.4,1.0,False,False,True
+2023-01-17,S004,Sunderland,157,Cloudy,4.0,0.7,False,False,True
+2023-01-17,S005,Middlesbrough,141,Cloudy,3.5,0.3,False,False,True
+2023-01-18,S001,Newcastle,213,Sunny,4.9,0.2,False,False,True
+2023-01-18,S002,Gateshead,188,Sunny,4.5,0.1,False,False,True
+2023-01-18,S003,Durham,153,Sunny,4.9,0.4,False,False,True
+2023-01-18,S004,Sunderland,174,Sunny,4.6,0.5,False,False,True
+2023-01-18,S005,Middlesbrough,159,Sunny,4.5,0.0,False,False,True
+2023-01-19,S001,Newcastle,233,Light Rain,5.0,1.5,False,False,True
+2023-01-19,S002,Gateshead,194,Light Rain,5.1,1.2,False,False,True
+2023-01-19,S003,Durham,162,Light Rain,5.5,1.0,False,False,True
+2023-01-19,S004,Sunderland,178,Light Rain,5.5,1.1,False,False,True
+2023-01-19,S005,Middlesbrough,180,Light Rain,5.8,0.8,False,False,True
+2023-01-20,S001,Newcastle,253,Light Rain,3.4,1.3,False,False,True
+2023-01-20,S002,Gateshead,233,Light Rain,3.0,1.8,False,False,True
+2023-01-20,S003,Durham,192,Light Rain,2.8,1.5,False,False,True
+2023-01-20,S004,Sunderland,214,Light Rain,3.7,2.0,False,False,True
+2023-01-20,S005,Middlesbrough,199,Light Rain,2.8,1.2,False,False,True
+2023-01-21,S001,Newcastle,301,Cloudy,7.0,0.3,True,False,True
+2023-01-21,S002,Gateshead,258,Cloudy,6.3,0.7,True,False,True
+2023-01-21,S003,Durham,218,Cloudy,6.9,0.5,True,False,True
+2023-01-21,S004,Sunderland,251,Cloudy,7.2,0.6,True,False,True
+2023-01-21,S005,Middlesbrough,226,Cloudy,6.2,0.7,True,False,True
+2023-01-22,S001,Newcastle,256,Cloudy,5.0,0.1,True,False,True
+2023-01-22,S002,Gateshead,214,Cloudy,4.9,0.6,True,False,True
+2023-01-22,S003,Durham,171,Cloudy,5.1,0.6,True,False,True
+2023-01-22,S004,Sunderland,198,Cloudy,5.5,0.2,True,False,True
+2023-01-22,S005,Middlesbrough,180,Cloudy,5.5,0.3,True,False,True
+2023-01-23,S001,Newcastle,172,Light Rain,6.1,2.5,False,False,True
+2023-01-23,S002,Gateshead,147,Light Rain,6.3,2.1,False,False,True
+2023-01-23,S003,Durham,131,Light Rain,6.8,2.7,False,False,True
+2023-01-23,S004,Sunderland,142,Light Rain,6.3,2.8,False,False,True
+2023-01-23,S005,Middlesbrough,138,Light Rain,6.6,2.5,False,False,True
+2023-01-24,S001,Newcastle,194,Cloudy,2.8,0.4,False,False,True
+2023-01-24,S002,Gateshead,160,Cloudy,2.7,0.5,False,False,True
+2023-01-24,S003,Durham,133,Cloudy,2.0,0.0,False,False,True
+2023-01-24,S004,Sunderland,155,Cloudy,2.2,0.8,False,False,True
+2023-01-24,S005,Middlesbrough,145,Cloudy,2.7,0.8,False,False,True
+2023-01-25,S001,Newcastle,206,Heavy Rain,2.7,5.0,False,False,True
+2023-01-25,S002,Gateshead,168,Heavy Rain,3.4,4.6,False,False,True
+2023-01-25,S003,Durham,142,Heavy Rain,3.2,4.4,False,False,True
+2023-01-25,S004,Sunderland,161,Heavy Rain,3.5,5.1,False,False,True
+2023-01-25,S005,Middlesbrough,152,Heavy Rain,3.5,5.0,False,False,True
+2023-01-26,S001,Newcastle,222,Heavy Rain,2.0,8.6,False,False,True
+2023-01-26,S002,Gateshead,194,Heavy Rain,2.4,8.6,False,False,True
+2023-01-26,S003,Durham,163,Heavy Rain,2.4,8.0,False,False,True
+2023-01-26,S004,Sunderland,183,Heavy Rain,2.4,7.8,False,False,True
+2023-01-26,S005,Middlesbrough,162,Heavy Rain,2.5,8.6,False,False,True
+2023-01-27,S001,Newcastle,259,Cloudy,5.9,0.5,False,False,True
+2023-01-27,S002,Gateshead,234,Cloudy,5.8,0.0,False,False,True
+2023-01-27,S003,Durham,185,Cloudy,5.8,0.0,False,False,True
+2023-01-27,S004,Sunderland,221,Cloudy,6.4,0.7,False,False,True
+2023-01-27,S005,Middlesbrough,206,Cloudy,5.9,0.3,False,False,True
+2023-01-28,S001,Newcastle,315,Cloudy,7.3,0.0,True,False,True
+2023-01-28,S002,Gateshead,267,Cloudy,7.4,0.0,True,False,True
+2023-01-28,S003,Durham,208,Cloudy,7.4,0.1,True,False,True
+2023-01-28,S004,Sunderland,244,Cloudy,6.5,0.2,True,False,True
+2023-01-28,S005,Middlesbrough,219,Cloudy,7.1,0.1,True,False,True
+2023-01-29,S001,Newcastle,240,Light Rain,4.6,1.3,True,False,True
+2023-01-29,S002,Gateshead,217,Light Rain,4.8,1.0,True,False,True
+2023-01-29,S003,Durham,174,Light Rain,5.0,1.5,True,False,True
+2023-01-29,S004,Sunderland,193,Light Rain,4.8,1.7,True,False,True
+2023-01-29,S005,Middlesbrough,184,Light Rain,4.7,1.4,True,False,True
+2023-01-30,S001,Newcastle,192,Cloudy,5.1,0.5,False,False,True
+2023-01-30,S002,Gateshead,153,Cloudy,5.5,0.0,False,False,True
+2023-01-30,S003,Durham,127,Cloudy,5.1,0.1,False,False,True
+2023-01-30,S004,Sunderland,151,Cloudy,5.2,0.0,False,False,True
+2023-01-30,S005,Middlesbrough,142,Cloudy,4.9,0.1,False,False,True
+2023-01-31,S001,Newcastle,204,Sunny,5.8,0.1,False,False,True
+2023-01-31,S002,Gateshead,176,Sunny,5.2,0.0,False,False,True
+2023-01-31,S003,Durham,144,Sunny,4.9,0.0,False,False,True
+2023-01-31,S004,Sunderland,163,Sunny,5.3,0.1,False,False,True
+2023-01-31,S005,Middlesbrough,151,Sunny,5.5,0.0,False,False,True
+2023-02-01,S001,Newcastle,215,Light Rain,4.5,2.0,False,False,True
+2023-02-01,S002,Gateshead,179,Light Rain,3.7,1.3,False,False,True
+2023-02-01,S003,Durham,146,Light Rain,4.1,1.8,False,False,True
+2023-02-01,S004,Sunderland,167,Light Rain,3.9,2.0,False,False,True
+2023-02-01,S005,Middlesbrough,154,Light Rain,4.3,1.9,False,False,True
+2023-02-02,S001,Newcastle,231,Cloudy,3.7,0.0,False,False,True
+2023-02-02,S002,Gateshead,211,Cloudy,4.3,0.0,False,False,True
+2023-02-02,S003,Durham,166,Cloudy,3.9,0.1,False,False,True
+2023-02-02,S004,Sunderland,185,Cloudy,3.7,0.2,False,False,True
+2023-02-02,S005,Middlesbrough,172,Cloudy,4.0,0.0,False,False,True
+2023-02-03,S001,Newcastle,253,Light Rain,3.3,2.0,False,False,True
+2023-02-03,S002,Gateshead,233,Light Rain,3.0,2.1,False,False,True
+2023-02-03,S003,Durham,178,Light Rain,3.5,2.4,False,False,True
+2023-02-03,S004,Sunderland,217,Light Rain,2.6,2.1,False,False,True
+2023-02-03,S005,Middlesbrough,205,Light Rain,3.4,2.4,False,False,True
+2023-02-04,S001,Newcastle,323,Sunny,6.8,0.1,True,False,True
+2023-02-04,S002,Gateshead,253,Sunny,6.8,0.4,True,False,True
+2023-02-04,S003,Durham,214,Sunny,6.5,0.2,True,False,True
+2023-02-04,S004,Sunderland,256,Sunny,6.3,0.3,True,False,True
+2023-02-04,S005,Middlesbrough,225,Sunny,6.4,0.4,True,False,True
+2023-02-05,S001,Newcastle,233,Heavy Rain,5.1,4.9,True,False,True
+2023-02-05,S002,Gateshead,194,Heavy Rain,5.6,4.8,True,False,True
+2023-02-05,S003,Durham,171,Heavy Rain,5.5,4.6,True,False,True
+2023-02-05,S004,Sunderland,194,Heavy Rain,5.0,4.6,True,False,True
+2023-02-05,S005,Middlesbrough,182,Heavy Rain,5.1,4.6,True,False,True
+2023-02-06,S001,Newcastle,174,Light Rain,3.9,1.3,False,False,True
+2023-02-06,S002,Gateshead,152,Light Rain,3.3,1.0,False,False,True
+2023-02-06,S003,Durham,125,Light Rain,3.7,1.0,False,False,True
+2023-02-06,S004,Sunderland,146,Light Rain,3.4,1.0,False,False,True
+2023-02-06,S005,Middlesbrough,131,Light Rain,4.1,1.2,False,False,True
+2023-02-07,S001,Newcastle,189,Light Rain,7.2,1.9,False,False,True
+2023-02-07,S002,Gateshead,158,Light Rain,7.1,2.7,False,False,True
+2023-02-07,S003,Durham,137,Light Rain,7.6,2.9,False,False,True
+2023-02-07,S004,Sunderland,152,Light Rain,7.2,2.6,False,False,True
+2023-02-07,S005,Middlesbrough,143,Light Rain,7.3,2.5,False,False,True
+2023-02-08,S001,Newcastle,212,Cloudy,3.6,0.0,False,False,True
+2023-02-08,S002,Gateshead,189,Cloudy,4.3,0.1,False,False,True
+2023-02-08,S003,Durham,151,Cloudy,3.8,0.2,False,False,True
+2023-02-08,S004,Sunderland,179,Cloudy,3.7,0.3,False,False,True
+2023-02-08,S005,Middlesbrough,160,Cloudy,3.6,0.1,False,False,True
+2023-02-09,S001,Newcastle,243,Light Rain,2.8,2.1,False,False,True
+2023-02-09,S002,Gateshead,208,Light Rain,2.7,2.0,False,False,True
+2023-02-09,S003,Durham,162,Light Rain,2.8,1.9,False,False,True
+2023-02-09,S004,Sunderland,182,Light Rain,3.4,2.0,False,False,True
+2023-02-09,S005,Middlesbrough,173,Light Rain,3.4,2.4,False,False,True
+2023-02-10,S001,Newcastle,271,Cloudy,3.4,0.5,False,False,True
+2023-02-10,S002,Gateshead,240,Cloudy,3.3,0.2,False,False,True
+2023-02-10,S003,Durham,195,Cloudy,3.7,0.2,False,False,True
+2023-02-10,S004,Sunderland,223,Cloudy,3.7,0.4,False,False,True
+2023-02-10,S005,Middlesbrough,195,Cloudy,3.1,0.0,False,False,True
+2023-02-11,S001,Newcastle,295,Cloudy,3.7,0.0,True,False,True
+2023-02-11,S002,Gateshead,261,Cloudy,3.8,0.6,True,False,True
+2023-02-11,S003,Durham,220,Cloudy,3.3,0.4,True,False,True
+2023-02-11,S004,Sunderland,243,Cloudy,3.9,0.0,True,False,True
+2023-02-11,S005,Middlesbrough,218,Cloudy,4.0,0.8,True,False,True
+2023-02-12,S001,Newcastle,257,Cloudy,3.3,0.7,True,False,True
+2023-02-12,S002,Gateshead,219,Cloudy,3.0,0.4,True,False,True
+2023-02-12,S003,Durham,170,Cloudy,2.7,0.4,True,False,True
+2023-02-12,S004,Sunderland,204,Cloudy,3.3,0.0,True,False,True
+2023-02-12,S005,Middlesbrough,182,Cloudy,3.4,0.6,True,False,True
+2023-02-13,S001,Newcastle,187,Light Rain,3.9,2.8,False,False,True
+2023-02-13,S002,Gateshead,148,Light Rain,3.5,2.9,False,False,True
+2023-02-13,S003,Durham,125,Light Rain,3.6,2.8,False,False,True
+2023-02-13,S004,Sunderland,150,Light Rain,4.0,3.3,False,False,True
+2023-02-13,S005,Middlesbrough,131,Light Rain,3.2,3.5,False,False,True
+2023-02-14,S001,Newcastle,190,Light Rain,7.1,2.5,False,False,True
+2023-02-14,S002,Gateshead,159,Light Rain,7.6,2.1,False,False,True
+2023-02-14,S003,Durham,127,Light Rain,7.5,2.3,False,False,True
+2023-02-14,S004,Sunderland,146,Light Rain,7.1,2.2,False,False,True
+2023-02-14,S005,Middlesbrough,143,Light Rain,7.4,2.1,False,False,True
+2023-02-15,S001,Newcastle,217,Sunny,6.7,0.4,False,False,True
+2023-02-15,S002,Gateshead,198,Sunny,6.9,0.0,False,False,True
+2023-02-15,S003,Durham,154,Sunny,7.3,0.0,False,False,True
+2023-02-15,S004,Sunderland,170,Sunny,6.7,0.4,False,False,True
+2023-02-15,S005,Middlesbrough,174,Sunny,6.8,0.0,False,False,True
+2023-02-16,S001,Newcastle,233,Heavy Rain,4.9,9.0,False,False,True
+2023-02-16,S002,Gateshead,195,Heavy Rain,4.2,9.6,False,False,True
+2023-02-16,S003,Durham,163,Heavy Rain,4.3,9.4,False,False,True
+2023-02-16,S004,Sunderland,174,Heavy Rain,4.7,9.5,False,False,True
+2023-02-16,S005,Middlesbrough,166,Heavy Rain,4.9,9.3,False,False,True
+2023-02-17,S001,Newcastle,273,Light Rain,6.7,0.9,False,False,True
+2023-02-17,S002,Gateshead,229,Light Rain,6.8,0.8,False,False,True
+2023-02-17,S003,Durham,179,Light Rain,6.9,0.7,False,False,True
+2023-02-17,S004,Sunderland,216,Light Rain,6.9,0.9,False,False,True
+2023-02-17,S005,Middlesbrough,197,Light Rain,6.8,0.9,False,False,True
+2023-02-18,S001,Newcastle,287,Cloudy,3.9,0.0,True,False,True
+2023-02-18,S002,Gateshead,246,Cloudy,4.3,0.4,True,False,True
+2023-02-18,S003,Durham,207,Cloudy,3.9,0.0,True,False,True
+2023-02-18,S004,Sunderland,250,Cloudy,4.2,0.3,True,False,True
+2023-02-18,S005,Middlesbrough,228,Cloudy,4.7,0.1,True,False,True
+2023-02-19,S001,Newcastle,254,Cloudy,3.2,0.0,True,False,True
+2023-02-19,S002,Gateshead,212,Cloudy,3.0,0.1,True,False,True
+2023-02-19,S003,Durham,167,Cloudy,3.3,0.6,True,False,True
+2023-02-19,S004,Sunderland,195,Cloudy,3.6,0.3,True,False,True
+2023-02-19,S005,Middlesbrough,183,Cloudy,3.1,0.5,True,False,True
+2023-02-20,S001,Newcastle,172,Light Rain,7.3,1.8,False,False,True
+2023-02-20,S002,Gateshead,152,Light Rain,7.0,1.5,False,False,True
+2023-02-20,S003,Durham,130,Light Rain,7.8,1.9,False,False,True
+2023-02-20,S004,Sunderland,143,Light Rain,7.7,1.8,False,False,True
+2023-02-20,S005,Middlesbrough,130,Light Rain,6.9,2.0,False,False,True
+2023-02-21,S001,Newcastle,202,Cloudy,3.5,0.8,False,False,True
+2023-02-21,S002,Gateshead,167,Cloudy,3.4,0.6,False,False,True
+2023-02-21,S003,Durham,129,Cloudy,3.9,0.6,False,False,True
+2023-02-21,S004,Sunderland,156,Cloudy,3.5,0.3,False,False,True
+2023-02-21,S005,Middlesbrough,142,Cloudy,3.7,0.2,False,False,True
+2023-02-22,S001,Newcastle,215,Sunny,7.8,0.1,False,False,True
+2023-02-22,S002,Gateshead,188,Sunny,8.1,0.2,False,False,True
+2023-02-22,S003,Durham,158,Sunny,8.4,0.0,False,False,True
+2023-02-22,S004,Sunderland,173,Sunny,7.7,0.2,False,False,True
+2023-02-22,S005,Middlesbrough,165,Sunny,7.6,0.0,False,False,True
+2023-02-23,S001,Newcastle,242,Cloudy,3.1,0.0,False,False,True
+2023-02-23,S002,Gateshead,194,Cloudy,2.7,0.4,False,False,True
+2023-02-23,S003,Durham,174,Cloudy,3.2,0.2,False,False,True
+2023-02-23,S004,Sunderland,182,Cloudy,3.2,0.6,False,False,True
+2023-02-23,S005,Middlesbrough,179,Cloudy,3.3,0.3,False,False,True
+2023-02-24,S001,Newcastle,265,Light Rain,7.7,1.7,False,False,True
+2023-02-24,S002,Gateshead,236,Light Rain,8.1,1.9,False,False,True
+2023-02-24,S003,Durham,186,Light Rain,7.2,1.3,False,False,True
+2023-02-24,S004,Sunderland,209,Light Rain,7.5,1.8,False,False,True
+2023-02-24,S005,Middlesbrough,198,Light Rain,7.7,1.4,False,False,True
+2023-02-25,S001,Newcastle,307,Cloudy,6.9,0.3,True,False,True
+2023-02-25,S002,Gateshead,269,Cloudy,6.4,0.0,True,False,True
+2023-02-25,S003,Durham,206,Cloudy,6.0,0.2,True,False,True
+2023-02-25,S004,Sunderland,230,Cloudy,6.3,0.1,True,False,True
+2023-02-25,S005,Middlesbrough,233,Cloudy,6.0,0.8,True,False,True
+2023-02-26,S001,Newcastle,252,Sunny,6.3,0.5,True,False,True
+2023-02-26,S002,Gateshead,223,Sunny,6.0,0.0,True,False,True
+2023-02-26,S003,Durham,181,Sunny,5.4,0.3,True,False,True
+2023-02-26,S004,Sunderland,210,Sunny,5.8,0.2,True,False,True
+2023-02-26,S005,Middlesbrough,196,Sunny,6.3,0.0,True,False,True
+2023-02-27,S001,Newcastle,177,Light Rain,5.8,1.5,False,False,True
+2023-02-27,S002,Gateshead,146,Light Rain,6.0,1.9,False,False,True
+2023-02-27,S003,Durham,127,Light Rain,6.5,1.5,False,False,True
+2023-02-27,S004,Sunderland,148,Light Rain,6.4,1.5,False,False,True
+2023-02-27,S005,Middlesbrough,131,Light Rain,6.6,2.0,False,False,True
+2023-02-28,S001,Newcastle,196,Light Rain,5.1,1.8,False,False,True
+2023-02-28,S002,Gateshead,161,Light Rain,5.2,1.3,False,False,True
+2023-02-28,S003,Durham,136,Light Rain,5.8,1.5,False,False,True
+2023-02-28,S004,Sunderland,154,Light Rain,5.3,1.2,False,False,True
+2023-02-28,S005,Middlesbrough,147,Light Rain,5.0,1.2,False,False,True
+2023-03-01,S001,Newcastle,213,Sunny,10.0,0.0,False,False,True
+2023-03-01,S002,Gateshead,194,Sunny,9.8,0.4,False,False,True
+2023-03-01,S003,Durham,155,Sunny,9.7,0.2,False,False,True
+2023-03-01,S004,Sunderland,174,Sunny,9.4,0.5,False,False,True
+2023-03-01,S005,Middlesbrough,159,Sunny,9.9,0.0,False,False,True
+2023-03-02,S001,Newcastle,230,Cloudy,8.9,0.8,False,False,True
+2023-03-02,S002,Gateshead,193,Cloudy,9.7,0.3,False,False,True
+2023-03-02,S003,Durham,174,Cloudy,8.9,0.6,False,False,True
+2023-03-02,S004,Sunderland,190,Cloudy,9.3,0.5,False,False,True
+2023-03-02,S005,Middlesbrough,187,Cloudy,9.3,0.1,False,False,True
+2023-03-03,S001,Newcastle,279,Sunny,11.6,0.1,False,False,True
+2023-03-03,S002,Gateshead,231,Sunny,11.8,0.4,False,False,True
+2023-03-03,S003,Durham,200,Sunny,11.9,0.4,False,False,True
+2023-03-03,S004,Sunderland,216,Sunny,12.2,0.0,False,False,True
+2023-03-03,S005,Middlesbrough,206,Sunny,12.2,0.0,False,False,True
+2023-03-04,S001,Newcastle,320,Sunny,9.4,0.0,True,False,True
+2023-03-04,S002,Gateshead,274,Sunny,8.8,0.1,True,False,True
+2023-03-04,S003,Durham,214,Sunny,9.5,0.0,True,False,True
+2023-03-04,S004,Sunderland,240,Sunny,8.7,0.0,True,False,True
+2023-03-04,S005,Middlesbrough,231,Sunny,8.9,0.1,True,False,True
+2023-03-05,S001,Newcastle,253,Light Rain,8.4,1.5,True,False,True
+2023-03-05,S002,Gateshead,212,Light Rain,8.8,1.0,True,False,True
+2023-03-05,S003,Durham,177,Light Rain,9.0,0.8,True,False,True
+2023-03-05,S004,Sunderland,193,Light Rain,9.0,1.5,True,False,True
+2023-03-05,S005,Middlesbrough,191,Light Rain,9.0,1.2,True,False,True
+2023-03-06,S001,Newcastle,174,Heavy Rain,10.9,9.4,False,False,True
+2023-03-06,S002,Gateshead,148,Heavy Rain,10.9,10.0,False,False,True
+2023-03-06,S003,Durham,127,Heavy Rain,11.3,10.3,False,False,True
+2023-03-06,S004,Sunderland,140,Heavy Rain,10.9,9.9,False,False,True
+2023-03-06,S005,Middlesbrough,135,Heavy Rain,10.9,10.1,False,False,True
+2023-03-07,S001,Newcastle,195,Light Rain,9.9,1.4,False,False,True
+2023-03-07,S002,Gateshead,155,Light Rain,9.8,1.1,False,False,True
+2023-03-07,S003,Durham,135,Light Rain,10.1,1.3,False,False,True
+2023-03-07,S004,Sunderland,157,Light Rain,10.3,1.3,False,False,True
+2023-03-07,S005,Middlesbrough,144,Light Rain,9.8,0.7,False,False,True
+2023-03-08,S001,Newcastle,219,Sunny,10.9,0.0,False,False,True
+2023-03-08,S002,Gateshead,181,Sunny,10.1,0.1,False,False,True
+2023-03-08,S003,Durham,158,Sunny,11.0,0.5,False,False,True
+2023-03-08,S004,Sunderland,175,Sunny,10.8,0.0,False,False,True
+2023-03-08,S005,Middlesbrough,169,Sunny,10.2,0.1,False,False,True
+2023-03-09,S001,Newcastle,243,Sunny,8.9,0.4,False,False,True
+2023-03-09,S002,Gateshead,212,Sunny,8.2,0.3,False,False,True
+2023-03-09,S003,Durham,169,Sunny,8.5,0.0,False,False,True
+2023-03-09,S004,Sunderland,187,Sunny,8.3,0.0,False,False,True
+2023-03-09,S005,Middlesbrough,190,Sunny,8.7,0.3,False,False,True
+2023-03-10,S001,Newcastle,266,Cloudy,6.6,0.1,False,False,True
+2023-03-10,S002,Gateshead,241,Cloudy,6.9,0.0,False,False,True
+2023-03-10,S003,Durham,185,Cloudy,6.4,0.2,False,False,True
+2023-03-10,S004,Sunderland,226,Cloudy,6.2,0.0,False,False,True
+2023-03-10,S005,Middlesbrough,212,Cloudy,6.8,0.8,False,False,True
+2023-03-11,S001,Newcastle,275,Heavy Rain,6.8,6.2,True,False,True
+2023-03-11,S002,Gateshead,248,Heavy Rain,7.1,6.0,True,False,True
+2023-03-11,S003,Durham,198,Heavy Rain,6.7,6.4,True,False,True
+2023-03-11,S004,Sunderland,237,Heavy Rain,6.6,6.0,True,False,True
+2023-03-11,S005,Middlesbrough,219,Heavy Rain,6.9,5.8,True,False,True
+2023-03-12,S001,Newcastle,254,Light Rain,9.2,3.5,True,False,True
+2023-03-12,S002,Gateshead,200,Light Rain,9.6,2.8,True,False,True
+2023-03-12,S003,Durham,172,Light Rain,9.5,3.2,True,False,True
+2023-03-12,S004,Sunderland,200,Light Rain,9.7,2.5,True,False,True
+2023-03-12,S005,Middlesbrough,174,Light Rain,9.6,3.0,True,False,True
+2023-03-13,S001,Newcastle,181,Sunny,8.0,0.1,False,False,True
+2023-03-13,S002,Gateshead,165,Sunny,7.6,0.1,False,False,True
+2023-03-13,S003,Durham,131,Sunny,7.8,0.2,False,False,True
+2023-03-13,S004,Sunderland,150,Sunny,7.9,0.2,False,False,True
+2023-03-13,S005,Middlesbrough,143,Sunny,8.1,0.1,False,False,True
+2023-03-14,S001,Newcastle,202,Sunny,9.7,0.0,False,False,True
+2023-03-14,S002,Gateshead,173,Sunny,10.0,0.2,False,False,True
+2023-03-14,S003,Durham,146,Sunny,9.5,0.0,False,False,True
+2023-03-14,S004,Sunderland,158,Sunny,10.1,0.0,False,False,True
+2023-03-14,S005,Middlesbrough,154,Sunny,9.5,0.0,False,False,True
+2023-03-15,S001,Newcastle,224,Sunny,9.6,0.3,False,False,True
+2023-03-15,S002,Gateshead,190,Sunny,8.9,0.3,False,False,True
+2023-03-15,S003,Durham,154,Sunny,9.2,0.3,False,False,True
+2023-03-15,S004,Sunderland,181,Sunny,9.4,0.0,False,False,True
+2023-03-15,S005,Middlesbrough,163,Sunny,8.8,0.5,False,False,True
+2023-03-16,S001,Newcastle,228,Cloudy,12.0,0.9,False,False,True
+2023-03-16,S002,Gateshead,207,Cloudy,12.3,0.7,False,False,True
+2023-03-16,S003,Durham,166,Cloudy,11.7,0.7,False,False,True
+2023-03-16,S004,Sunderland,188,Cloudy,11.3,0.4,False,False,True
+2023-03-16,S005,Middlesbrough,179,Cloudy,11.8,0.6,False,False,True
+2023-03-17,S001,Newcastle,250,Heavy Rain,9.9,8.4,False,False,True
+2023-03-17,S002,Gateshead,213,Heavy Rain,9.2,8.3,False,False,True
+2023-03-17,S003,Durham,179,Heavy Rain,9.9,8.9,False,False,True
+2023-03-17,S004,Sunderland,215,Heavy Rain,9.9,8.5,False,False,True
+2023-03-17,S005,Middlesbrough,188,Heavy Rain,9.1,9.1,False,False,True
+2023-03-18,S001,Newcastle,324,Sunny,7.7,0.0,True,False,True
+2023-03-18,S002,Gateshead,265,Sunny,8.3,0.0,True,False,True
+2023-03-18,S003,Durham,210,Sunny,7.8,0.0,True,False,True
+2023-03-18,S004,Sunderland,258,Sunny,8.2,0.0,True,False,True
+2023-03-18,S005,Middlesbrough,232,Sunny,7.8,0.2,True,False,True
+2023-03-19,S001,Newcastle,266,Sunny,11.6,0.2,True,False,True
+2023-03-19,S002,Gateshead,216,Sunny,11.3,0.0,True,False,True
+2023-03-19,S003,Durham,172,Sunny,11.3,0.0,True,False,True
+2023-03-19,S004,Sunderland,208,Sunny,11.6,0.5,True,False,True
+2023-03-19,S005,Middlesbrough,199,Sunny,11.2,0.0,True,False,True
+2023-03-20,S001,Newcastle,177,Light Rain,11.3,2.8,False,False,True
+2023-03-20,S002,Gateshead,151,Light Rain,11.7,3.1,False,False,True
+2023-03-20,S003,Durham,120,Light Rain,11.6,2.5,False,False,True
+2023-03-20,S004,Sunderland,145,Light Rain,11.4,2.2,False,False,True
+2023-03-20,S005,Middlesbrough,140,Light Rain,12.1,2.6,False,False,True
+2023-03-21,S001,Newcastle,191,Heavy Rain,9.4,7.5,False,False,True
+2023-03-21,S002,Gateshead,160,Heavy Rain,9.6,6.8,False,False,True
+2023-03-21,S003,Durham,135,Heavy Rain,9.9,6.8,False,False,True
+2023-03-21,S004,Sunderland,150,Heavy Rain,10.1,6.9,False,False,True
+2023-03-21,S005,Middlesbrough,143,Heavy Rain,9.6,7.6,False,False,True
+2023-03-22,S001,Newcastle,216,Cloudy,6.4,0.9,False,False,True
+2023-03-22,S002,Gateshead,177,Cloudy,6.5,0.1,False,False,True
+2023-03-22,S003,Durham,147,Cloudy,6.6,0.2,False,False,True
+2023-03-22,S004,Sunderland,167,Cloudy,7.0,0.0,False,False,True
+2023-03-22,S005,Middlesbrough,167,Cloudy,6.4,0.8,False,False,True
+2023-03-23,S001,Newcastle,226,Cloudy,7.5,0.3,False,False,True
+2023-03-23,S002,Gateshead,203,Cloudy,8.0,0.3,False,False,True
+2023-03-23,S003,Durham,164,Cloudy,7.9,0.4,False,False,True
+2023-03-23,S004,Sunderland,196,Cloudy,8.0,0.0,False,False,True
+2023-03-23,S005,Middlesbrough,179,Cloudy,7.9,0.5,False,False,True
+2023-03-24,S001,Newcastle,273,Cloudy,10.7,0.4,False,False,True
+2023-03-24,S002,Gateshead,220,Cloudy,11.2,0.0,False,False,True
+2023-03-24,S003,Durham,185,Cloudy,10.7,0.3,False,False,True
+2023-03-24,S004,Sunderland,227,Cloudy,10.9,0.4,False,False,True
+2023-03-24,S005,Middlesbrough,207,Cloudy,11.1,0.0,False,False,True
+2023-03-25,S001,Newcastle,303,Cloudy,9.4,0.1,True,False,True
+2023-03-25,S002,Gateshead,264,Cloudy,9.7,0.0,True,False,True
+2023-03-25,S003,Durham,219,Cloudy,10.1,0.0,True,False,True
+2023-03-25,S004,Sunderland,232,Cloudy,9.6,0.1,True,False,True
+2023-03-25,S005,Middlesbrough,238,Cloudy,9.2,0.2,True,False,True
+2023-03-26,S001,Newcastle,259,Sunny,10.2,0.2,True,False,True
+2023-03-26,S002,Gateshead,216,Sunny,9.6,0.0,True,False,True
+2023-03-26,S003,Durham,182,Sunny,9.6,0.0,True,False,True
+2023-03-26,S004,Sunderland,201,Sunny,9.9,0.0,True,False,True
+2023-03-26,S005,Middlesbrough,199,Sunny,9.5,0.0,True,False,True
+2023-03-27,S001,Newcastle,179,Heavy Rain,8.7,3.7,False,False,True
+2023-03-27,S002,Gateshead,150,Heavy Rain,8.6,3.7,False,False,True
+2023-03-27,S003,Durham,118,Heavy Rain,7.8,4.3,False,False,True
+2023-03-27,S004,Sunderland,146,Heavy Rain,8.6,4.2,False,False,True
+2023-03-27,S005,Middlesbrough,130,Heavy Rain,8.3,4.2,False,False,True
+2023-03-28,S001,Newcastle,202,Cloudy,6.9,0.5,False,False,True
+2023-03-28,S002,Gateshead,158,Cloudy,7.1,0.4,False,False,True
+2023-03-28,S003,Durham,131,Cloudy,7.2,0.3,False,False,True
+2023-03-28,S004,Sunderland,150,Cloudy,6.6,0.3,False,False,True
+2023-03-28,S005,Middlesbrough,141,Cloudy,6.4,0.4,False,False,True
+2023-03-29,S001,Newcastle,212,Cloudy,6.5,0.7,False,False,True
+2023-03-29,S002,Gateshead,187,Cloudy,6.7,0.7,False,False,True
+2023-03-29,S003,Durham,149,Cloudy,7.0,0.9,False,False,True
+2023-03-29,S004,Sunderland,180,Cloudy,7.0,0.5,False,False,True
+2023-03-29,S005,Middlesbrough,168,Cloudy,6.8,0.0,False,False,True
+2023-03-30,S001,Newcastle,253,Sunny,10.7,0.0,False,False,True
+2023-03-30,S002,Gateshead,203,Sunny,11.2,0.0,False,False,True
+2023-03-30,S003,Durham,174,Sunny,10.8,0.0,False,False,True
+2023-03-30,S004,Sunderland,197,Sunny,11.3,0.1,False,False,True
+2023-03-30,S005,Middlesbrough,177,Sunny,10.9,0.0,False,False,True
+2023-03-31,S001,Newcastle,251,Heavy Rain,5.9,8.1,False,False,True
+2023-03-31,S002,Gateshead,219,Heavy Rain,6.0,8.1,False,False,True
+2023-03-31,S003,Durham,180,Heavy Rain,6.4,8.5,False,False,True
+2023-03-31,S004,Sunderland,198,Heavy Rain,6.3,7.8,False,False,True
+2023-03-31,S005,Middlesbrough,201,Heavy Rain,5.7,7.9,False,False,True

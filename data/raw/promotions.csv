@@ -1,0 +1,6 @@
+promotion_id,promotion_name,applicable_category,discount_percentage,start_date,end_date
+PR001,Breakfast Combo,Breakfast,15,2023-01-01,2023-03-31
+PR002,Burger Meal Deal,Main,20,2023-01-01,2023-03-31
+PR003,Pizza Tuesday,Main,15,2023-01-01,2023-03-31
+PR004,Coffee & Cake,Beverage,10,2023-01-15,2023-02-28
+PR005,Dessert Deal,Dessert,15,2023-02-01,2023-03-31

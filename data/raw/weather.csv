@@ -1,0 +1,451 @@
+weather_date,city,max_temperature,rainfall_mm,weather_condition
+2023-01-01,Newcastle,1.8,1.4,Light Rain
+2023-01-01,Gateshead,2.3,1.6,Light Rain
+2023-01-01,Durham,1.7,1.1,Light Rain
+2023-01-01,Sunderland,1.7,0.9,Light Rain
+2023-01-01,Middlesbrough,2.1,0.7,Light Rain
+2023-01-02,Newcastle,5.0,0.4,Cloudy
+2023-01-02,Gateshead,5.6,0.0,Cloudy
+2023-01-02,Durham,5.6,0.5,Cloudy
+2023-01-02,Sunderland,5.1,0.0,Cloudy
+2023-01-02,Middlesbrough,5.7,0.1,Cloudy
+2023-01-03,Newcastle,2.6,0.7,Cloudy
+2023-01-03,Gateshead,2.7,0.4,Cloudy
+2023-01-03,Durham,3.0,0.3,Cloudy
+2023-01-03,Sunderland,2.5,0.7,Cloudy
+2023-01-03,Middlesbrough,2.6,0.8,Cloudy
+2023-01-04,Newcastle,5.3,0.4,Light Rain
+2023-01-04,Gateshead,5.1,0.3,Light Rain
+2023-01-04,Durham,5.1,0.4,Light Rain
+2023-01-04,Sunderland,5.7,0.5,Light Rain
+2023-01-04,Middlesbrough,5.4,0.3,Light Rain
+2023-01-05,Newcastle,6.8,0.0,Cloudy
+2023-01-05,Gateshead,6.9,0.0,Cloudy
+2023-01-05,Durham,6.6,0.8,Cloudy
+2023-01-05,Sunderland,6.8,0.4,Cloudy
+2023-01-05,Middlesbrough,6.9,0.6,Cloudy
+2023-01-06,Newcastle,3.0,3.0,Heavy Rain
+2023-01-06,Gateshead,2.9,3.6,Heavy Rain
+2023-01-06,Durham,3.5,3.0,Heavy Rain
+2023-01-06,Sunderland,3.3,3.1,Heavy Rain
+2023-01-06,Middlesbrough,3.6,3.2,Heavy Rain
+2023-01-07,Newcastle,3.0,0.4,Cloudy
+2023-01-07,Gateshead,3.6,0.2,Cloudy
+2023-01-07,Durham,3.0,0.8,Cloudy
+2023-01-07,Sunderland,3.2,0.0,Cloudy
+2023-01-07,Middlesbrough,2.8,0.0,Cloudy
+2023-01-08,Newcastle,5.5,1.5,Light Rain
+2023-01-08,Gateshead,6.5,1.6,Light Rain
+2023-01-08,Durham,6.4,2.0,Light Rain
+2023-01-08,Sunderland,5.5,1.8,Light Rain
+2023-01-08,Middlesbrough,6.1,1.6,Light Rain
+2023-01-09,Newcastle,5.1,0.1,Cloudy
+2023-01-09,Gateshead,5.7,0.5,Cloudy
+2023-01-09,Durham,5.0,0.1,Cloudy
+2023-01-09,Sunderland,4.9,0.5,Cloudy
+2023-01-09,Middlesbrough,5.6,0.0,Cloudy
+2023-01-10,Newcastle,5.3,0.9,Light Rain
+2023-01-10,Gateshead,5.3,0.9,Light Rain
+2023-01-10,Durham,4.5,0.7,Light Rain
+2023-01-10,Sunderland,4.6,1.3,Light Rain
+2023-01-10,Middlesbrough,5.4,1.2,Light Rain
+2023-01-11,Newcastle,2.7,0.0,Cloudy
+2023-01-11,Gateshead,2.3,0.0,Cloudy
+2023-01-11,Durham,2.6,0.7,Cloudy
+2023-01-11,Sunderland,1.9,0.4,Cloudy
+2023-01-11,Middlesbrough,2.3,0.2,Cloudy
+2023-01-12,Newcastle,4.2,4.7,Heavy Rain
+2023-01-12,Gateshead,3.8,4.3,Heavy Rain
+2023-01-12,Durham,4.6,4.6,Heavy Rain
+2023-01-12,Sunderland,4.1,4.5,Heavy Rain
+2023-01-12,Middlesbrough,3.7,4.2,Heavy Rain
+2023-01-13,Newcastle,4.7,0.0,Cloudy
+2023-01-13,Gateshead,5.1,0.0,Cloudy
+2023-01-13,Durham,5.3,0.5,Cloudy
+2023-01-13,Sunderland,4.5,0.0,Cloudy
+2023-01-13,Middlesbrough,5.1,0.0,Cloudy
+2023-01-14,Newcastle,6.7,0.6,Cloudy
+2023-01-14,Gateshead,7.0,0.0,Cloudy
+2023-01-14,Durham,6.3,0.2,Cloudy
+2023-01-14,Sunderland,6.6,0.3,Cloudy
+2023-01-14,Middlesbrough,6.9,0.5,Cloudy
+2023-01-15,Newcastle,2.4,0.0,Sunny
+2023-01-15,Gateshead,2.9,0.0,Sunny
+2023-01-15,Durham,2.2,0.0,Sunny
+2023-01-15,Sunderland,2.4,0.0,Sunny
+2023-01-15,Middlesbrough,2.2,0.4,Sunny
+2023-01-16,Newcastle,5.9,0.8,Cloudy
+2023-01-16,Gateshead,6.6,0.8,Cloudy
+2023-01-16,Durham,6.7,0.6,Cloudy
+2023-01-16,Sunderland,6.0,0.3,Cloudy
+2023-01-16,Middlesbrough,6.0,0.2,Cloudy
+2023-01-17,Newcastle,3.7,0.8,Cloudy
+2023-01-17,Gateshead,3.8,0.4,Cloudy
+2023-01-17,Durham,4.4,1.0,Cloudy
+2023-01-17,Sunderland,4.0,0.7,Cloudy
+2023-01-17,Middlesbrough,3.5,0.3,Cloudy
+2023-01-18,Newcastle,4.9,0.2,Sunny
+2023-01-18,Gateshead,4.5,0.1,Sunny
+2023-01-18,Durham,4.9,0.4,Sunny
+2023-01-18,Sunderland,4.6,0.5,Sunny
+2023-01-18,Middlesbrough,4.5,0.0,Sunny
+2023-01-19,Newcastle,5.0,1.5,Light Rain
+2023-01-19,Gateshead,5.1,1.2,Light Rain
+2023-01-19,Durham,5.5,1.0,Light Rain
+2023-01-19,Sunderland,5.5,1.1,Light Rain
+2023-01-19,Middlesbrough,5.8,0.8,Light Rain
+2023-01-20,Newcastle,3.4,1.3,Light Rain
+2023-01-20,Gateshead,3.0,1.8,Light Rain
+2023-01-20,Durham,2.8,1.5,Light Rain
+2023-01-20,Sunderland,3.7,2.0,Light Rain
+2023-01-20,Middlesbrough,2.8,1.2,Light Rain
+2023-01-21,Newcastle,7.0,0.3,Cloudy
+2023-01-21,Gateshead,6.3,0.7,Cloudy
+2023-01-21,Durham,6.9,0.5,Cloudy
+2023-01-21,Sunderland,7.2,0.6,Cloudy
+2023-01-21,Middlesbrough,6.2,0.7,Cloudy
+2023-01-22,Newcastle,5.0,0.1,Cloudy
+2023-01-22,Gateshead,4.9,0.6,Cloudy
+2023-01-22,Durham,5.1,0.6,Cloudy
+2023-01-22,Sunderland,5.5,0.2,Cloudy
+2023-01-22,Middlesbrough,5.5,0.3,Cloudy
+2023-01-23,Newcastle,6.1,2.5,Light Rain
+2023-01-23,Gateshead,6.3,2.1,Light Rain
+2023-01-23,Durham,6.8,2.7,Light Rain
+2023-01-23,Sunderland,6.3,2.8,Light Rain
+2023-01-23,Middlesbrough,6.6,2.5,Light Rain
+2023-01-24,Newcastle,2.8,0.4,Cloudy
+2023-01-24,Gateshead,2.7,0.5,Cloudy
+2023-01-24,Durham,2.0,0.0,Cloudy
+2023-01-24,Sunderland,2.2,0.8,Cloudy
+2023-01-24,Middlesbrough,2.7,0.8,Cloudy
+2023-01-25,Newcastle,2.7,5.0,Heavy Rain
+2023-01-25,Gateshead,3.4,4.6,Heavy Rain
+2023-01-25,Durham,3.2,4.4,Heavy Rain
+2023-01-25,Sunderland,3.5,5.1,Heavy Rain
+2023-01-25,Middlesbrough,3.5,5.0,Heavy Rain
+2023-01-26,Newcastle,2.0,8.6,Heavy Rain
+2023-01-26,Gateshead,2.4,8.6,Heavy Rain
+2023-01-26,Durham,2.4,8.0,Heavy Rain
+2023-01-26,Sunderland,2.4,7.8,Heavy Rain
+2023-01-26,Middlesbrough,2.5,8.6,Heavy Rain
+2023-01-27,Newcastle,5.9,0.5,Cloudy
+2023-01-27,Gateshead,5.8,0.0,Cloudy
+2023-01-27,Durham,5.8,0.0,Cloudy
+2023-01-27,Sunderland,6.4,0.7,Cloudy
+2023-01-27,Middlesbrough,5.9,0.3,Cloudy
+2023-01-28,Newcastle,7.3,0.0,Cloudy
+2023-01-28,Gateshead,7.4,0.0,Cloudy
+2023-01-28,Durham,7.4,0.1,Cloudy
+2023-01-28,Sunderland,6.5,0.2,Cloudy
+2023-01-28,Middlesbrough,7.1,0.1,Cloudy
+2023-01-29,Newcastle,4.6,1.3,Light Rain
+2023-01-29,Gateshead,4.8,1.0,Light Rain
+2023-01-29,Durham,5.0,1.5,Light Rain
+2023-01-29,Sunderland,4.8,1.7,Light Rain
+2023-01-29,Middlesbrough,4.7,1.4,Light Rain
+2023-01-30,Newcastle,5.1,0.5,Cloudy
+2023-01-30,Gateshead,5.5,0.0,Cloudy
+2023-01-30,Durham,5.1,0.1,Cloudy
+2023-01-30,Sunderland,5.2,0.0,Cloudy
+2023-01-30,Middlesbrough,4.9,0.1,Cloudy
+2023-01-31,Newcastle,5.8,0.1,Sunny
+2023-01-31,Gateshead,5.2,0.0,Sunny
+2023-01-31,Durham,4.9,0.0,Sunny
+2023-01-31,Sunderland,5.3,0.1,Sunny
+2023-01-31,Middlesbrough,5.5,0.0,Sunny
+2023-02-01,Newcastle,4.5,2.0,Light Rain
+2023-02-01,Gateshead,3.7,1.3,Light Rain
+2023-02-01,Durham,4.1,1.8,Light Rain
+2023-02-01,Sunderland,3.9,2.0,Light Rain
+2023-02-01,Middlesbrough,4.3,1.9,Light Rain
+2023-02-02,Newcastle,3.7,0.0,Cloudy
+2023-02-02,Gateshead,4.3,0.0,Cloudy
+2023-02-02,Durham,3.9,0.1,Cloudy
+2023-02-02,Sunderland,3.7,0.2,Cloudy
+2023-02-02,Middlesbrough,4.0,0.0,Cloudy
+2023-02-03,Newcastle,3.3,2.0,Light Rain
+2023-02-03,Gateshead,3.0,2.1,Light Rain
+2023-02-03,Durham,3.5,2.4,Light Rain
+2023-02-03,Sunderland,2.6,2.1,Light Rain
+2023-02-03,Middlesbrough,3.4,2.4,Light Rain
+2023-02-04,Newcastle,6.8,0.1,Sunny
+2023-02-04,Gateshead,6.8,0.4,Sunny
+2023-02-04,Durham,6.5,0.2,Sunny
+2023-02-04,Sunderland,6.3,0.3,Sunny
+2023-02-04,Middlesbrough,6.4,0.4,Sunny
+2023-02-05,Newcastle,5.1,4.9,Heavy Rain
+2023-02-05,Gateshead,5.6,4.8,Heavy Rain
+2023-02-05,Durham,5.5,4.6,Heavy Rain
+2023-02-05,Sunderland,5.0,4.6,Heavy Rain
+2023-02-05,Middlesbrough,5.1,4.6,Heavy Rain
+2023-02-06,Newcastle,3.9,1.3,Light Rain
+2023-02-06,Gateshead,3.3,1.0,Light Rain
+2023-02-06,Durham,3.7,1.0,Light Rain
+2023-02-06,Sunderland,3.4,1.0,Light Rain
+2023-02-06,Middlesbrough,4.1,1.2,Light Rain
+2023-02-07,Newcastle,7.2,1.9,Light Rain
+2023-02-07,Gateshead,7.1,2.7,Light Rain
+2023-02-07,Durham,7.6,2.9,Light Rain
+2023-02-07,Sunderland,7.2,2.6,Light Rain
+2023-02-07,Middlesbrough,7.3,2.5,Light Rain
+2023-02-08,Newcastle,3.6,0.0,Cloudy
+2023-02-08,Gateshead,4.3,0.1,Cloudy
+2023-02-08,Durham,3.8,0.2,Cloudy
+2023-02-08,Sunderland,3.7,0.3,Cloudy
+2023-02-08,Middlesbrough,3.6,0.1,Cloudy
+2023-02-09,Newcastle,2.8,2.1,Light Rain
+2023-02-09,Gateshead,2.7,2.0,Light Rain
+2023-02-09,Durham,2.8,1.9,Light Rain
+2023-02-09,Sunderland,3.4,2.0,Light Rain
+2023-02-09,Middlesbrough,3.4,2.4,Light Rain
+2023-02-10,Newcastle,3.4,0.5,Cloudy
+2023-02-10,Gateshead,3.3,0.2,Cloudy
+2023-02-10,Durham,3.7,0.2,Cloudy
+2023-02-10,Sunderland,3.7,0.4,Cloudy
+2023-02-10,Middlesbrough,3.1,0.0,Cloudy
+2023-02-11,Newcastle,3.7,0.0,Cloudy
+2023-02-11,Gateshead,3.8,0.6,Cloudy
+2023-02-11,Durham,3.3,0.4,Cloudy
+2023-02-11,Sunderland,3.9,0.0,Cloudy
+2023-02-11,Middlesbrough,4.0,0.8,Cloudy
+2023-02-12,Newcastle,3.3,0.7,Cloudy
+2023-02-12,Gateshead,3.0,0.4,Cloudy
+2023-02-12,Durham,2.7,0.4,Cloudy
+2023-02-12,Sunderland,3.3,0.0,Cloudy
+2023-02-12,Middlesbrough,3.4,0.6,Cloudy
+2023-02-13,Newcastle,3.9,2.8,Light Rain
+2023-02-13,Gateshead,3.5,2.9,Light Rain
+2023-02-13,Durham,3.6,2.8,Light Rain
+2023-02-13,Sunderland,4.0,3.3,Light Rain
+2023-02-13,Middlesbrough,3.2,3.5,Light Rain
+2023-02-14,Newcastle,7.1,2.5,Light Rain
+2023-02-14,Gateshead,7.6,2.1,Light Rain
+2023-02-14,Durham,7.5,2.3,Light Rain
+2023-02-14,Sunderland,7.1,2.2,Light Rain
+2023-02-14,Middlesbrough,7.4,2.1,Light Rain
+2023-02-15,Newcastle,6.7,0.4,Sunny
+2023-02-15,Gateshead,6.9,0.0,Sunny
+2023-02-15,Durham,7.3,0.0,Sunny
+2023-02-15,Sunderland,6.7,0.4,Sunny
+2023-02-15,Middlesbrough,6.8,0.0,Sunny
+2023-02-16,Newcastle,4.9,9.0,Heavy Rain
+2023-02-16,Gateshead,4.2,9.6,Heavy Rain
+2023-02-16,Durham,4.3,9.4,Heavy Rain
+2023-02-16,Sunderland,4.7,9.5,Heavy Rain
+2023-02-16,Middlesbrough,4.9,9.3,Heavy Rain
+2023-02-17,Newcastle,6.7,0.9,Light Rain
+2023-02-17,Gateshead,6.8,0.8,Light Rain
+2023-02-17,Durham,6.9,0.7,Light Rain
+2023-02-17,Sunderland,6.9,0.9,Light Rain
+2023-02-17,Middlesbrough,6.8,0.9,Light Rain
+2023-02-18,Newcastle,3.9,0.0,Cloudy
+2023-02-18,Gateshead,4.3,0.4,Cloudy
+2023-02-18,Durham,3.9,0.0,Cloudy
+2023-02-18,Sunderland,4.2,0.3,Cloudy
+2023-02-18,Middlesbrough,4.7,0.1,Cloudy
+2023-02-19,Newcastle,3.2,0.0,Cloudy
+2023-02-19,Gateshead,3.0,0.1,Cloudy
+2023-02-19,Durham,3.3,0.6,Cloudy
+2023-02-19,Sunderland,3.6,0.3,Cloudy
+2023-02-19,Middlesbrough,3.1,0.5,Cloudy
+2023-02-20,Newcastle,7.3,1.8,Light Rain
+2023-02-20,Gateshead,7.0,1.5,Light Rain
+2023-02-20,Durham,7.8,1.9,Light Rain
+2023-02-20,Sunderland,7.7,1.8,Light Rain
+2023-02-20,Middlesbrough,6.9,2.0,Light Rain
+2023-02-21,Newcastle,3.5,0.8,Cloudy
+2023-02-21,Gateshead,3.4,0.6,Cloudy
+2023-02-21,Durham,3.9,0.6,Cloudy
+2023-02-21,Sunderland,3.5,0.3,Cloudy
+2023-02-21,Middlesbrough,3.7,0.2,Cloudy
+2023-02-22,Newcastle,7.8,0.1,Sunny
+2023-02-22,Gateshead,8.1,0.2,Sunny
+2023-02-22,Durham,8.4,0.0,Sunny
+2023-02-22,Sunderland,7.7,0.2,Sunny
+2023-02-22,Middlesbrough,7.6,0.0,Sunny
+2023-02-23,Newcastle,3.1,0.0,Cloudy
+2023-02-23,Gateshead,2.7,0.4,Cloudy
+2023-02-23,Durham,3.2,0.2,Cloudy
+2023-02-23,Sunderland,3.2,0.6,Cloudy
+2023-02-23,Middlesbrough,3.3,0.3,Cloudy
+2023-02-24,Newcastle,7.7,1.7,Light Rain
+2023-02-24,Gateshead,8.1,1.9,Light Rain
+2023-02-24,Durham,7.2,1.3,Light Rain
+2023-02-24,Sunderland,7.5,1.8,Light Rain
+2023-02-24,Middlesbrough,7.7,1.4,Light Rain
+2023-02-25,Newcastle,6.9,0.3,Cloudy
+2023-02-25,Gateshead,6.4,0.0,Cloudy
+2023-02-25,Durham,6.0,0.2,Cloudy
+2023-02-25,Sunderland,6.3,0.1,Cloudy
+2023-02-25,Middlesbrough,6.0,0.8,Cloudy
+2023-02-26,Newcastle,6.3,0.5,Sunny
+2023-02-26,Gateshead,6.0,0.0,Sunny
+2023-02-26,Durham,5.4,0.3,Sunny
+2023-02-26,Sunderland,5.8,0.2,Sunny
+2023-02-26,Middlesbrough,6.3,0.0,Sunny
+2023-02-27,Newcastle,5.8,1.5,Light Rain
+2023-02-27,Gateshead,6.0,1.9,Light Rain
+2023-02-27,Durham,6.5,1.5,Light Rain
+2023-02-27,Sunderland,6.4,1.5,Light Rain
+2023-02-27,Middlesbrough,6.6,2.0,Light Rain
+2023-02-28,Newcastle,5.1,1.8,Light Rain
+2023-02-28,Gateshead,5.2,1.3,Light Rain
+2023-02-28,Durham,5.8,1.5,Light Rain
+2023-02-28,Sunderland,5.3,1.2,Light Rain
+2023-02-28,Middlesbrough,5.0,1.2,Light Rain
+2023-03-01,Newcastle,10.0,0.0,Sunny
+2023-03-01,Gateshead,9.8,0.4,Sunny
+2023-03-01,Durham,9.7,0.2,Sunny
+2023-03-01,Sunderland,9.4,0.5,Sunny
+2023-03-01,Middlesbrough,9.9,0.0,Sunny
+2023-03-02,Newcastle,8.9,0.8,Cloudy
+2023-03-02,Gateshead,9.7,0.3,Cloudy
+2023-03-02,Durham,8.9,0.6,Cloudy
+2023-03-02,Sunderland,9.3,0.5,Cloudy
+2023-03-02,Middlesbrough,9.3,0.1,Cloudy
+2023-03-03,Newcastle,11.6,0.1,Sunny
+2023-03-03,Gateshead,11.8,0.4,Sunny
+2023-03-03,Durham,11.9,0.4,Sunny
+2023-03-03,Sunderland,12.2,0.0,Sunny
+2023-03-03,Middlesbrough,12.2,0.0,Sunny
+2023-03-04,Newcastle,9.4,0.0,Sunny
+2023-03-04,Gateshead,8.8,0.1,Sunny
+2023-03-04,Durham,9.5,0.0,Sunny
+2023-03-04,Sunderland,8.7,0.0,Sunny
+2023-03-04,Middlesbrough,8.9,0.1,Sunny
+2023-03-05,Newcastle,8.4,1.5,Light Rain
+2023-03-05,Gateshead,8.8,1.0,Light Rain
+2023-03-05,Durham,9.0,0.8,Light Rain
+2023-03-05,Sunderland,9.0,1.5,Light Rain
+2023-03-05,Middlesbrough,9.0,1.2,Light Rain
+2023-03-06,Newcastle,10.9,9.4,Heavy Rain
+2023-03-06,Gateshead,10.9,10.0,Heavy Rain
+2023-03-06,Durham,11.3,10.3,Heavy Rain
+2023-03-06,Sunderland,10.9,9.9,Heavy Rain
+2023-03-06,Middlesbrough,10.9,10.1,Heavy Rain
+2023-03-07,Newcastle,9.9,1.4,Light Rain
+2023-03-07,Gateshead,9.8,1.1,Light Rain
+2023-03-07,Durham,10.1,1.3,Light Rain
+2023-03-07,Sunderland,10.3,1.3,Light Rain
+2023-03-07,Middlesbrough,9.8,0.7,Light Rain
+2023-03-08,Newcastle,10.9,0.0,Sunny
+2023-03-08,Gateshead,10.1,0.1,Sunny
+2023-03-08,Durham,11.0,0.5,Sunny
+2023-03-08,Sunderland,10.8,0.0,Sunny
+2023-03-08,Middlesbrough,10.2,0.1,Sunny
+2023-03-09,Newcastle,8.9,0.4,Sunny
+2023-03-09,Gateshead,8.2,0.3,Sunny
+2023-03-09,Durham,8.5,0.0,Sunny
+2023-03-09,Sunderland,8.3,0.0,Sunny
+2023-03-09,Middlesbrough,8.7,0.3,Sunny
+2023-03-10,Newcastle,6.6,0.1,Cloudy
+2023-03-10,Gateshead,6.9,0.0,Cloudy
+2023-03-10,Durham,6.4,0.2,Cloudy
+2023-03-10,Sunderland,6.2,0.0,Cloudy
+2023-03-10,Middlesbrough,6.8,0.8,Cloudy
+2023-03-11,Newcastle,6.8,6.2,Heavy Rain
+2023-03-11,Gateshead,7.1,6.0,Heavy Rain
+2023-03-11,Durham,6.7,6.4,Heavy Rain
+2023-03-11,Sunderland,6.6,6.0,Heavy Rain
+2023-03-11,Middlesbrough,6.9,5.8,Heavy Rain
+2023-03-12,Newcastle,9.2,3.5,Light Rain
+2023-03-12,Gateshead,9.6,2.8,Light Rain
+2023-03-12,Durham,9.5,3.2,Light Rain
+2023-03-12,Sunderland,9.7,2.5,Light Rain
+2023-03-12,Middlesbrough,9.6,3.0,Light Rain
+2023-03-13,Newcastle,8.0,0.1,Sunny
+2023-03-13,Gateshead,7.6,0.1,Sunny
+2023-03-13,Durham,7.8,0.2,Sunny
+2023-03-13,Sunderland,7.9,0.2,Sunny
+2023-03-13,Middlesbrough,8.1,0.1,Sunny
+2023-03-14,Newcastle,9.7,0.0,Sunny
+2023-03-14,Gateshead,10.0,0.2,Sunny
+2023-03-14,Durham,9.5,0.0,Sunny
+2023-03-14,Sunderland,10.1,0.0,Sunny
+2023-03-14,Middlesbrough,9.5,0.0,Sunny
+2023-03-15,Newcastle,9.6,0.3,Sunny
+2023-03-15,Gateshead,8.9,0.3,Sunny
+2023-03-15,Durham,9.2,0.3,Sunny
+2023-03-15,Sunderland,9.4,0.0,Sunny
+2023-03-15,Middlesbrough,8.8,0.5,Sunny
+2023-03-16,Newcastle,12.0,0.9,Cloudy
+2023-03-16,Gateshead,12.3,0.7,Cloudy
+2023-03-16,Durham,11.7,0.7,Cloudy
+2023-03-16,Sunderland,11.3,0.4,Cloudy
+2023-03-16,Middlesbrough,11.8,0.6,Cloudy
+2023-03-17,Newcastle,9.9,8.4,Heavy Rain
+2023-03-17,Gateshead,9.2,8.3,Heavy Rain
+2023-03-17,Durham,9.9,8.9,Heavy Rain
+2023-03-17,Sunderland,9.9,8.5,Heavy Rain
+2023-03-17,Middlesbrough,9.1,9.1,Heavy Rain
+2023-03-18,Newcastle,7.7,0.0,Sunny
+2023-03-18,Gateshead,8.3,0.0,Sunny
+2023-03-18,Durham,7.8,0.0,Sunny
+2023-03-18,Sunderland,8.2,0.0,Sunny
+2023-03-18,Middlesbrough,7.8,0.2,Sunny
+2023-03-19,Newcastle,11.6,0.2,Sunny
+2023-03-19,Gateshead,11.3,0.0,Sunny
+2023-03-19,Durham,11.3,0.0,Sunny
+2023-03-19,Sunderland,11.6,0.5,Sunny
+2023-03-19,Middlesbrough,11.2,0.0,Sunny
+2023-03-20,Newcastle,11.3,2.8,Light Rain
+2023-03-20,Gateshead,11.7,3.1,Light Rain
+2023-03-20,Durham,11.6,2.5,Light Rain
+2023-03-20,Sunderland,11.4,2.2,Light Rain
+2023-03-20,Middlesbrough,12.1,2.6,Light Rain
+2023-03-21,Newcastle,9.4,7.5,Heavy Rain
+2023-03-21,Gateshead,9.6,6.8,Heavy Rain
+2023-03-21,Durham,9.9,6.8,Heavy Rain
+2023-03-21,Sunderland,10.1,6.9,Heavy Rain
+2023-03-21,Middlesbrough,9.6,7.6,Heavy Rain
+2023-03-22,Newcastle,6.4,0.9,Cloudy
+2023-03-22,Gateshead,6.5,0.1,Cloudy
+2023-03-22,Durham,6.6,0.2,Cloudy
+2023-03-22,Sunderland,7.0,0.0,Cloudy
+2023-03-22,Middlesbrough,6.4,0.8,Cloudy
+2023-03-23,Newcastle,7.5,0.3,Cloudy
+2023-03-23,Gateshead,8.0,0.3,Cloudy
+2023-03-23,Durham,7.9,0.4,Cloudy
+2023-03-23,Sunderland,8.0,0.0,Cloudy
+2023-03-23,Middlesbrough,7.9,0.5,Cloudy
+2023-03-24,Newcastle,10.7,0.4,Cloudy
+2023-03-24,Gateshead,11.2,0.0,Cloudy
+2023-03-24,Durham,10.7,0.3,Cloudy
+2023-03-24,Sunderland,10.9,0.4,Cloudy
+2023-03-24,Middlesbrough,11.1,0.0,Cloudy
+2023-03-25,Newcastle,9.4,0.1,Cloudy
+2023-03-25,Gateshead,9.7,0.0,Cloudy
+2023-03-25,Durham,10.1,0.0,Cloudy
+2023-03-25,Sunderland,9.6,0.1,Cloudy
+2023-03-25,Middlesbrough,9.2,0.2,Cloudy
+2023-03-26,Newcastle,10.2,0.2,Sunny
+2023-03-26,Gateshead,9.6,0.0,Sunny
+2023-03-26,Durham,9.6,0.0,Sunny
+2023-03-26,Sunderland,9.9,0.0,Sunny
+2023-03-26,Middlesbrough,9.5,0.0,Sunny
+2023-03-27,Newcastle,8.7,3.7,Heavy Rain
+2023-03-27,Gateshead,8.6,3.7,Heavy Rain
+2023-03-27,Durham,7.8,4.3,Heavy Rain
+2023-03-27,Sunderland,8.6,4.2,Heavy Rain
+2023-03-27,Middlesbrough,8.3,4.2,Heavy Rain
+2023-03-28,Newcastle,6.9,0.5,Cloudy
+2023-03-28,Gateshead,7.1,0.4,Cloudy
+2023-03-28,Durham,7.2,0.3,Cloudy
+2023-03-28,Sunderland,6.6,0.3,Cloudy
+2023-03-28,Middlesbrough,6.4,0.4,Cloudy
+2023-03-29,Newcastle,6.5,0.7,Cloudy
+2023-03-29,Gateshead,6.7,0.7,Cloudy
+2023-03-29,Durham,7.0,0.9,Cloudy
+2023-03-29,Sunderland,7.0,0.5,Cloudy
+2023-03-29,Middlesbrough,6.8,0.0,Cloudy
+2023-03-30,Newcastle,10.7,0.0,Sunny
+2023-03-30,Gateshead,11.2,0.0,Sunny
+2023-03-30,Durham,10.8,0.0,Sunny
+2023-03-30,Sunderland,11.3,0.1,Sunny
+2023-03-30,Middlesbrough,10.9,0.0,Sunny
+2023-03-31,Newcastle,5.9,8.1,Heavy Rain
+2023-03-31,Gateshead,6.0,8.1,Heavy Rain
+2023-03-31,Durham,6.4,8.5,Heavy Rain
+2023-03-31,Sunderland,6.3,7.8,Heavy Rain
+2023-03-31,Middlesbrough,5.7,7.9,Heavy Rain
